@@ -10,8 +10,8 @@ import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import com.davemorrissey.labs.subsamplingscaleimageview.ImageSource
-import com.davemorrissey.labs.subsamplingscaleimageview.SubsamplingScaleImageView
+import com.davemorrissey.labs.subscaleview.ImageSource
+import com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView
 import kotlinx.coroutines.*
 import java.io.File
 import java.io.FileOutputStream
